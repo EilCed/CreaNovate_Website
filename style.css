@@ -5,3 +5,18 @@ html {
 body {
   margin: 2rem;
 }
+
+
+/* PRODUCTS */
+
+.ProdCards {
+   display: flex;
+   flex-direction: row;
+   flex-wrap: wrap;
+   padding-bottom: 2rem;
+}
+
+.card {
+   margin: 1%;
+}
+
