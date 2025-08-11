@@ -23,18 +23,46 @@ body {
    min-width: 280px;
 }
 
+.card img {
+  width: 250px;
+  height: auto;
+}
+
 /* OUR DESIGN */
 
 .Layout {
   display: flex;
   flex-direction: row;
   flex-wrap: wrap;
-  gap: 1rem;
+  gap: 3rem;
   padding-bottom: 2rem;
+  padding-top: 2rem;
+  justify-content: center;
 }
 
-.Lay img {
-  width: 200px;
+.Layout .Lay img {
+  width: 550px;
   height: auto;
 }
 
+.ColorsNfont {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 7rem;
+  padding-bottom: 2rem;
+  padding-top: 2rem;
+  justify-content: center;
+}
+
+/* HELP */
+
+.SupportRequest {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 5rem;
+  padding-bottom: 2rem;
+  padding-top: 2rem;
+  
+}
