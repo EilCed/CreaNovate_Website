@@ -62,8 +62,8 @@ body {
 .SupportRequest {
   display: flex;
   flex-direction: row;
-  flex-wrap: nowrap;
-  gap: 2rem;
+  flex-wrap: wrap;
+  gap: 0.5rem;
   padding-bottom: 2rem;
   padding-top: 2rem;
 }
