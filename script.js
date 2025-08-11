@@ -17,7 +17,7 @@ function generateMessage () {
   let type = document.getElementById ("type").value;
   let details = document.getElementById ("details").value;
 
-  if (type == "Other (please specify") {
+  if (type == "Other (please specify)") {
     type = "with a certain matter"
   }
   
