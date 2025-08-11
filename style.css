@@ -60,15 +60,15 @@ body {
 /* HELP */
 
 .SupportRequest {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
   gap: 2rem;
   padding-bottom: 2rem;
   padding-top: 2rem;
 }
 
-@media (max-width: 768px) {
-  .SupportRequest {
-    grid-template-columns: 1fr;
-  }
+.SuppItem {
+  width: 700px;
 }
+
