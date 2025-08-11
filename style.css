@@ -26,6 +26,8 @@ body {
 .card img {
   width: 250px;
   height: auto;
+  display: block;
+  margin: 0 auto;
 }
 
 /* OUR DESIGN */
