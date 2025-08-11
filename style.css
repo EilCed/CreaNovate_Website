@@ -62,11 +62,10 @@ body {
 .SupportRequest {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 1rem;
+  gap: 2rem;
   padding-bottom: 2rem;
   padding-top: 2rem;
 }
-
 
 @media (max-width: 768px) {
   .SupportRequest {
