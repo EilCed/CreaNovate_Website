@@ -21,5 +21,5 @@ function generateMessage () {
     type = "with a certain matter";
   }
   
-  displayMessage.innerHTML = "Hello, my name is " + name + " writing from " + location + ". I would greatly appreciate your support with " + type + ". Here are some details about my request: " + details + \n + ". Any form of support would greatly help me in my technology journey. Thank you for your time!" + \n + "Warm Regards," + \n + name;
+  displayMessage.innerHTML = "Hello, my name is " + name + " writing from " + location + ". I would greatly appreciate your support with " + type + ". Here are some details about my request: " + details + ".<br><br>Any form of support would greatly help me in my technology journey. Thank you for your time!<br><br>Warm Regards,<br>" + name;
 }
