@@ -18,8 +18,8 @@ function generateMessage () {
   let details = document.getElementById ("details").value;
 
   if (type == "Other (please specify)") {
-    type = "with a certain matter"
+    type = "with a certain matter";
   }
   
-  displayMessage.innerHTML = "Hello, my name is " + name + " writing from " + location + ". I would greatly appreciate your support with " + type + ". Here are some additional details about my request: " + details + ". Any form of support would greatly help me in my technology journey. Thank you for your time!";
+  displayMessage.innerHTML = "Hello, my name is " + name + " writing from " + location + ". I would greatly appreciate your support with " + type + ". Here are some details about my request: " + details + \n + ". Any form of support would greatly help me in my technology journey. Thank you for your time!" + \n + "Warm Regards," + \n + name;
 }
