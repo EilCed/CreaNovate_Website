@@ -23,3 +23,18 @@ body {
    min-width: 280px;
 }
 
+/* OUR DESIGN */
+
+.Layout {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding-bottom: 2rem;
+}
+
+.Lay img {
+  width: 200px;
+  height: auto;
+}
+
