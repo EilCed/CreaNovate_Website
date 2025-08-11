@@ -63,13 +63,14 @@ body {
   display: flex;
   flex-direction: row;
   flex-wrap: nowrap;
-  gap: 0.5px;
+  gap: 1rem;
   padding-bottom: 2rem;
   padding-top: 2rem;
   align-items: stretch;
 }
 
 .SuppItem {
-  width: 700px;
+  flex: 1;
+  max-width: 400px;
 }
 
