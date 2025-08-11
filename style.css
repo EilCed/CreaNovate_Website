@@ -6,6 +6,15 @@ body {
   margin: 2rem;
 }
 
+/* HOME */
+
+.HpContent {
+
+  align-items: center;
+  
+}
+
+
 
 /* PRODUCTS */
 
@@ -71,6 +80,6 @@ body {
 
 .SuppItem {
   flex: 1;
-  max-width: 400px;
+  max-width: 500px;
 }
 
