@@ -62,14 +62,14 @@ body {
 .SupportRequest {
   display: flex;
   flex-direction: row;
-  flex-wrap: wrap;
-  gap: 0.5rem;
+  flex-wrap: nowrap;
+  gap: 0.5px;
   padding-bottom: 2rem;
   padding-top: 2rem;
+  align-items: stretch;
 }
 
 .SuppItem {
-  flex: 1;
-  min-width: 300px;
+  width: 700px;
 }
 
