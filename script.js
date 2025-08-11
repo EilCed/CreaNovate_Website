@@ -6,7 +6,7 @@ let generateBtn = document.getElementById ("generateBtn")
 
 
 if(generateBtn) {
-  generateBtn.addEventListener("click", "generateMessage");
+  generateBtn.addEventListener("click", generateMessage);
 }
 
 // Function for the Feature //
