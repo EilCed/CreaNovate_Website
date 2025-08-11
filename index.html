@@ -176,13 +176,41 @@
 Please fill out the form below to help us understand your needs.
 Once completed, you will receive a personalized email template that you can send directly to us!</p>
 
+
+<div class= "SupportRequest"
+
+  <div class= "SuppItem">
+  
 <input type= "text" id="name" placeholder= "Name">
   <br> <br>
-<input type= "text" id="location" placeholder= "Country/State"
+    
+<input type= "text" id="location" placeholder= "Country/State">
   <br> <br>
+    
+<select id="type" placeholder="Type of Support">
+  <option value="Marketing Assistance">Marketing Assistance</option>
+  <option value="Access to Free Tools">Access to Free Tools</option>
+  <option value="Internet Connectivity Help">Internet Connectivity Help</option>
+  <option value="Other (plase specify)">Other</option>
+</select>
+  <br><br>
+    
+<input type= "text" id="details" placeholder= "Additional details">
+  <br><br>
   
-<input type= "text" id="details" placeholder=>
-<p id= "message"></p>
+  </div>
+
+  <div class= "SuppItem"
+    <p id= "message"></p>
+  </div>
+
+</div>
+
+  
+<div class= "GenButton">
+<button id= "generateBtn">Generate your message!</button>
+</div>
+  
 
 
   
