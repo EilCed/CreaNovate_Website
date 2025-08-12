@@ -15,7 +15,8 @@ div {
 /* HOME */
 
 .HpContent {
-  height:100vh;
+  height: 100vh;
+  margin: -2rem;
   padding-top: 8rem;
   text-align: center;
   background-image: linear-gradient(to bottom,#1F1E1E, #292828, #121414);
