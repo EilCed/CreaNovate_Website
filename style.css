@@ -8,9 +8,41 @@ body {
 }
 
 section {
-  padding: 2rem;
+  padding: 3rem;
+  padding-right: 4rem;
 }
 
+/* TEXT STYLES */ 
+
+.Crea {
+  text-color:#BFCDE0;
+}
+
+.Novate {
+  text-color: #7F7FD4;
+}
+
+h1 {
+  font-family: Kumbh Sans, sans-serif;
+  color: #BFCDE0;
+}
+
+h2 {
+  font-family: Kumbh Sans, sans-serif;
+  font-weight: 450px;
+}
+
+h3 {
+  font-family: Kumbh Sans, sans-serif;
+  font-weight: 500px;
+  font-size: 1.6em;
+}
+
+p {
+  font-family: Mada,sans-serif;
+  font-size: 1.2em;
+  line-height: 2;
+}
 
 /* FOR ALL DIVS */
 div {
@@ -63,6 +95,11 @@ section#HomePage {
   height: auto;
   display: block;
   margin: 0 auto;
+}
+
+.card p {
+  line-height: 1.1em;
+  font-size:17px;
 }
 
 /* OUR DESIGN */
