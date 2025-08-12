@@ -11,10 +11,6 @@ section {
   padding: 2rem;
 }
 
-/* Override padding for home page to remove it */
-section#HomePage {
-  padding: 0;
-}
 
 /* FOR ALL DIVS */
 div {
@@ -23,6 +19,11 @@ div {
 
 /* HOME */
 
+
+section#HomePage {
+  padding: 0;
+}
+
 .HpContent {
   height: 100vh;
   padding-top: 8rem;
@@ -30,12 +31,14 @@ div {
   background-image: linear-gradient(to bottom,#1F1E1E, #292828, #121414);
 }
 
+#logoImage {
+  border-radius: 15%;
+}
+
 /* MISSION */
 
-.mContent {
-
-
-
+.iContent {
+  padding-top: 2rem;
 }
 
 
