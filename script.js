@@ -1,5 +1,5 @@
 
-// Navigation for About Creator button
+// Take to About Creator button
 let aboutBtn = document.getElementById("abtMeBtn");
 
 if(aboutBtn) {
@@ -8,6 +8,19 @@ if(aboutBtn) {
 
 function TaketoAbtCreator() {
   window.location.href = "aboutCreator.html";
+}
+
+
+// Go back to Home Page //
+
+let backBtn = document.getElementById("TakeBack");
+
+if(backBtn) {
+  backBtn.addEventListener("click", TaketoHome);
+}
+
+function TaketoHome() {
+  window.location.href = "index.html";
 }
 
 
