@@ -15,11 +15,12 @@ section {
 /* TEXT STYLES */ 
 
 .Crea {
-  text-color:#BFCDE0;
+  color:#BFCDE0;
+  
 }
 
 .Novate {
-  text-color: #7F7FD4;
+  color: #7F7FD4;
 }
 
 h1 {
