@@ -14,13 +14,20 @@ section {
 
 /* TEXT STYLES */ 
 
+.navbar-brand {
+  font-family: Kumbh Sans, sans-serif;
+  font-size: 1.5em;
+}
+
 .Crea {
   color:#BFCDE0;
+  font-weight: 700px;
   
 }
 
 .Novate {
   color: #7F7FD4;
+  font-weight: 500px;
 }
 
 h1 {
