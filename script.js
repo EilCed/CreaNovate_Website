@@ -1,8 +1,14 @@
 
-// 
+// Navigation for About Creator button
+let aboutBtn = document.getElementById("abtMeBtn");
 
+if(aboutBtn) {
+  aboutBtn.addEventListener("click", TaketoAbtCreator);
+}
 
-
+function TaketoAbtCreator() {
+  window.location.href = "aboutCreator.html";
+}
 
 
 // Create message Feature //

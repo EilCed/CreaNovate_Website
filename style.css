@@ -163,3 +163,20 @@ section#HomePage {
   max-width: 500px;
 }
 
+/* ABOUT CREATOR */
+
+.Skills {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  gap: 1rem;
+  padding-bottom: 2rem;
+  padding-top: 2rem;
+  align-items: center;
+}
+
+.skill img {
+  flex: 1;
+  height: 200px;
+  width: auto;
+}
