@@ -3,9 +3,17 @@ html {
   width: 100%;
 }
 body {
-  padding: 2rem;
   background-color: #1F1E1E;
   color: white;
+}
+
+section {
+  padding: 2rem;
+}
+
+/* Override padding for home page to remove it */
+section#HomePage {
+  padding: 0;
 }
 
 /* FOR ALL DIVS */
@@ -17,7 +25,6 @@ div {
 
 .HpContent {
   height: 100vh;
-  margin: -2rem;
   padding-top: 8rem;
   text-align: center;
   background-image: linear-gradient(to bottom,#1F1E1E, #292828, #121414);
