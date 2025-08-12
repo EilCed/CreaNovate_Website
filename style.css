@@ -5,11 +5,12 @@ html {
 body {
   padding: 2rem;
   background-color: #1F1E1E;
+  color: white;
 }
 
-/* Apply div styling */
+/* FOR ALL DIVS */
 div {
-  color: #BFCDE0;
+  
 }
 
 /* HOME */
@@ -22,6 +23,13 @@ div {
   background-image: linear-gradient(to bottom,#1F1E1E, #292828, #121414);
 }
 
+/* MISSION */
+
+.mContent {
+
+
+
+}
 
 
 /* PRODUCTS */
