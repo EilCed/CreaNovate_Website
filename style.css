@@ -4,7 +4,12 @@ html {
 }
 body {
   padding: 2rem;
-  
+  background-color: #1F1E1E;
+}
+
+/* Apply div styling */
+div {
+  color: #BFCDE0;
 }
 
 /* HOME */
