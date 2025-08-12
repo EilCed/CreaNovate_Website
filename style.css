@@ -17,7 +17,7 @@ section {
 .navbar-brand {
   font-family: Kumbh Sans, sans-serif;
   font-size: 1.5em;
-  font-weight: 590;
+  font-weight: 550;
 }
 
 .Crea {
@@ -61,6 +61,7 @@ div {
 
 section#HomePage {
   padding: 0;
+  padding-right:0
 }
 
 .HpContent {
@@ -72,6 +73,16 @@ section#HomePage {
 
 #logoImage {
   border-radius: 15%;
+}
+
+.abtMe {
+  padding-bottom: 2rem;
+}
+
+#abtMeBtn {
+  font-family: Kumbh Sans, sans-serif;
+  font-weight: bold;
+  color: 
 }
 
 /* MISSION */
