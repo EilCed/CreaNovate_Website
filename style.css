@@ -3,15 +3,17 @@ html {
   width: 100%;
 }
 body {
-  margin: 2rem;
+  padding: 2rem;
+  
 }
 
 /* HOME */
 
 .HpContent {
-
-  align-items: center;
-  
+  height:100vh;
+  padding-top: 8rem;
+  text-align: center;
+  background-image: linear-gradient(to bottom, #292828, #000505);
 }
 
 
